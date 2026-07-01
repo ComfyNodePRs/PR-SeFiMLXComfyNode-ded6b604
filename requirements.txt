@@ -1,0 +1,9 @@
+mlx>=0.18.0
+huggingface_hub>=0.24.0
+safetensors>=0.4.0
+numpy
+# transformers + einops + torch are already provided by ComfyUI; listed here so the
+# node also works in a bare environment. torch is used only during one-time model
+# conversion (building the reference DiT to extract weights); inference is pure MLX.
+transformers>=4.44.0
+einops

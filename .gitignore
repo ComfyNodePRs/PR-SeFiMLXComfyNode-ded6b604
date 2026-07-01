@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# macOS
+.DS_Store
+
+# Editor / env
+.venv/
+venv/
+.idea/
+.vscode/
+
+# Model weights & converted caches (never commit these)
+*.safetensors
+*.ckpt
+*.bin
+*.pt
+models/
+
+# Scratch output from dev/ parity scripts
+/tmp/sefi_parity*
+*_parity*.png
